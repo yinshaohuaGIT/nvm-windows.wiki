@@ -1,4 +1,3 @@
-# nvm使用
 ### 1. nvm下载安装
 nvm-setup.zip：这是一个安装包，下载之后点击安装
 ### 2. 配置nvm和[node](https://so.csdn.net/so/search?q=node&spm=1001.2101.3001.7020)下载的镜像源
