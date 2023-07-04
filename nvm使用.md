@@ -23,4 +23,11 @@ nvm-setup.zip：这是一个安装包，下载之后点击安装
 ### 4.错误处理
 * ![image](https://user-images.githubusercontent.com/112628282/187909050-279ff460-c09c-4aea-b046-c86dbbaa988d.png)
 * node版本下载完成后放入nvm文件夹，下载地址：https://npm.taobao.org/mirrors/node/
+* ![image](https://github.com/yinshaohuaGIT/nvm-windows/assets/112628282/e229f38f-35e5-4075-a898-ab732d5b2882)
+* 配置环境变量(可通过 window+r —> sysdm.cpl —> 高级 —>环境变量)
+
+* NVM_HOME=H:application vm vm所在目录
+* NVM_SYMLINK=H:application vm odejs 快捷方式所在的目录
+* PATH += %NVM_HOME%;%NVM_SYMLINK%;
+
 
