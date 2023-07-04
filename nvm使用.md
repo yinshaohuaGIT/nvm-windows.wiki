@@ -23,6 +23,7 @@ nvm-setup.zip：这是一个安装包，下载之后点击安装
 ### 4.错误处理
 * ![image](https://user-images.githubusercontent.com/112628282/187909050-279ff460-c09c-4aea-b046-c86dbbaa988d.png)
 * node版本下载完成后放入nvm文件夹，下载地址：https://npm.taobao.org/mirrors/node/
+* 安装nvm之后node不可用，“node”不是内部或外部命令，也不是可运行的程序或批处理文件，文件目录下创建nodejs空文件夹，不要放任何东西，然后修改环境变量；
 * ![image](https://github.com/yinshaohuaGIT/nvm-windows/assets/112628282/e229f38f-35e5-4075-a898-ab732d5b2882)
 * 配置环境变量(可通过 window+r —> sysdm.cpl —> 高级 —>环境变量)
 
